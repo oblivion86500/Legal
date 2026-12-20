@@ -1,0 +1,2 @@
+# Legal
+Just a repo
